@@ -1,10 +1,10 @@
 {
-  "last_run": "2026-12-03T00:08:33.965Z",
-  "last_run_melbourne": "3 Dec 2026, 11:08:33 am",
-  "next_run": "2026-12-04T00:08:33.965Z",
-  "next_run_melbourne": "4 Dec 2026, 11:08:33 am",
-  "run_count": 104,
+  "last_run": "2026-12-04T02:59:08.089Z",
+  "last_run_melbourne": "4 Dec 2026, 01:59:08 pm",
+  "next_run": "2026-12-05T02:59:08.089Z",
+  "next_run_melbourne": "5 Dec 2026, 01:59:08 pm",
+  "run_count": 105,
   "status": "success",
-  "last_check": "2026-12-03T00:08:33.965Z",
+  "last_check": "2026-12-04T02:59:08.089Z",
   "timezone": "Australia/Melbourne (UTC+10 AEST / UTC+11 AEDT)"
 }
