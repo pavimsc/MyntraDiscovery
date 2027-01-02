@@ -1,10 +1,10 @@
 {
-  "last_run": "2027-01-01T09:30:41.473Z",
-  "last_run_melbourne": "1 Jan 2027, 08:30:41 pm",
-  "next_run": "2027-01-02T09:30:41.473Z",
-  "next_run_melbourne": "2 Jan 2027, 08:30:41 pm",
-  "run_count": 133,
+  "last_run": "2027-01-02T08:55:31.829Z",
+  "last_run_melbourne": "2 Jan 2027, 07:55:31 pm",
+  "next_run": "2027-01-03T08:55:31.829Z",
+  "next_run_melbourne": "3 Jan 2027, 07:55:31 pm",
+  "run_count": 134,
   "status": "success",
-  "last_check": "2027-01-01T09:30:41.473Z",
+  "last_check": "2027-01-02T08:55:31.829Z",
   "timezone": "Australia/Melbourne (UTC+10 AEST / UTC+11 AEDT)"
 }
